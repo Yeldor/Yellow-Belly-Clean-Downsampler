@@ -1,6 +1,6 @@
 cmake_minimum_required(VERSION 3.22)
 
-project(CleanDownsampler VERSION 1.1.0 LANGUAGES C CXX)
+project(CleanDownsampler VERSION 1.1.1 LANGUAGES C CXX)
 
 set(CMAKE_CXX_STANDARD 20)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
@@ -22,19 +22,20 @@ else()
     FetchContent_MakeAvailable(JUCE)
 endif()
 
-include(yellum/yellum.cmake)
+include(brandkit/brandkit.cmake)
 
 # The manufacturer and plugin codes are the original Clean Downsampler's. DAWs
 # find the plugin by them, so changing either breaks saved projects.
 juce_add_plugin(CleanDownsampler
     VERSION                  ${PROJECT_VERSION}
-    COMPANY_NAME             "Yellum"
+    COMPANY_NAME             "${BRAND}"
+    BUNDLE_ID                "com.yeldor.cleandownsampler"
     PLUGIN_MANUFACTURER_CODE CdMf
     PLUGIN_CODE              Cdsr
     FORMATS                  VST3 AU
-    PRODUCT_NAME             "Yellum Clean Downsampler"
+    PRODUCT_NAME             "${BRAND} Clean Downsampler"
     DESCRIPTION              "Clean sample-rate reducer with a steep anti-alias filter"
-    ICON_BIG                 "${CMAKE_CURRENT_SOURCE_DIR}/yellum/farmer-icon.png"
+    ICON_BIG                 "${CMAKE_CURRENT_SOURCE_DIR}/brandkit/farmer-icon.png"
     IS_SYNTH                 FALSE
     NEEDS_MIDI_INPUT         FALSE
     NEEDS_MIDI_OUTPUT        FALSE
@@ -51,9 +52,9 @@ target_compile_definitions(CleanDownsampler PUBLIC
     JUCE_USE_CURL=0
     JUCE_VST3_CAN_REPLACE_VST2=0)
 
-yellum_brand(CleanDownsampler
-    PRODUCT "Yellum Clean Downsampler"
-    REPO    Yellum-Clean-Downsampler
+brandkit_add(CleanDownsampler
+    PRODUCT "${BRAND} Clean Downsampler"
+    REPO    ${BRAND_SLUG}-Clean-Downsampler
     KEY     clean-downsampler-win64)
 
 target_link_libraries(CleanDownsampler

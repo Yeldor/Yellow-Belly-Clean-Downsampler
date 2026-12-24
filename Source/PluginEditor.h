@@ -1,7 +1,7 @@
 #pragma once
 
 #include "PluginProcessor.h"
-#include "YellumBar.h"
+#include "BrandBar.h"
 
 class RubberBlueLookAndFeel : public juce::LookAndFeel_V4
 {
@@ -26,7 +26,7 @@ private:
     juce::Slider knob;
     juce::Label readout;
     juce::AudioProcessorValueTreeState::SliderAttachment attachment;
-    yellum::BrandBar brand;
+    brandkit::BrandBar brand;
     juce::TooltipWindow tooltips { this, 700 };
 
     JUCE_DECLARE_NON_COPYABLE_WITH_LEAK_DETECTOR (CleanDownsamplerEditor)

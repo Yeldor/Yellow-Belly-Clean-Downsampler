@@ -72,7 +72,7 @@ CleanDownsamplerEditor::CleanDownsamplerEditor (CleanDownsamplerProcessor& p)
     knob.onValueChange();
 
     addAndMakeVisible (brand);
-    setSize (faceW, faceH + yellum::BrandBar::height);
+    setSize (faceW, faceH + brandkit::BrandBar::height);
 }
 
 CleanDownsamplerEditor::~CleanDownsamplerEditor() { knob.setLookAndFeel (nullptr); }
@@ -81,7 +81,7 @@ void CleanDownsamplerEditor::resized()
 {
     knob.setBounds (Rectangle<int> (200, 200).withCentre ({ faceW / 2, 190 }));
     readout.setBounds (faceW / 2 - 70, 294, 140, 20);
-    brand.setBounds (0, faceH, faceW, yellum::BrandBar::height);
+    brand.setBounds (0, faceH, faceW, brandkit::BrandBar::height);
 }
 
 void CleanDownsamplerEditor::paint (Graphics& g)

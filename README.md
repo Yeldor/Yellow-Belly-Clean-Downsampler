@@ -1,20 +1,20 @@
-<p align="center"><img src="yellum/farmer.png" alt="Yellum: a farmer asleep on a couch with his belly out" width="420"></p>
+<p align="center"><img src="brandkit/farmer.png" alt="Yellow Belly: a farmer asleep on a couch with his belly out" width="420"></p>
 
-# Yellum Clean Downsampler
+# Yellow Belly Clean Downsampler
 
 Lowers the sample rate without the usual gritty aliasing. One knob: the target rate, from 44100 Hz down to 20 Hz.
 
-**[Download the latest version](https://github.com/Yeldor/Yellum-Clean-Downsampler/releases/latest)** (Windows 64-bit, VST3)
+**[Download the latest version](https://github.com/Yeldor/Yellow-Belly-Clean-Downsampler/releases/latest)** (Windows 64-bit, VST3)
 
 ![Screenshot](docs/screenshot.png)
 
 ## Install
 
 1. Close your DAW.
-2. Copy the `Yellum Clean Downsampler.vst3` folder from the zip into `C:\Program Files\Common Files\VST3`.
+2. Copy the `Yellow Belly Clean Downsampler.vst3` folder from the zip into `C:\Program Files\Common Files\VST3`.
 3. Open your DAW and rescan plugins. In FL Studio: *Options > Manage plugins > Find more plugins*.
 
-Every plugin in the family starts with **Yellum**, so searching for that finds them all.
+Every plugin in the family starts with **Yellow Belly**, so searching for that finds them all.
 
 ## Update
 
