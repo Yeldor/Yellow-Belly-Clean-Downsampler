@@ -4,7 +4,9 @@
 
 Lowers the sample rate without the usual gritty aliasing. One knob: the target rate, from 44100 Hz down to 20 Hz.
 
-**[Download the latest version](https://github.com/Yeldor/Yellow-Belly-Clean-Downsampler/releases/latest)** (Windows 64-bit: VST3. macOS 11 or newer, Apple silicon and Intel: VST3 and Audio Unit)
+**[Download the latest version](https://github.com/Yeldor/Yellow-Belly-Clean-Downsampler/releases/latest)** (Windows 64-bit: VST®3. macOS 11 or newer, Apple silicon and Intel: VST3 and Audio Unit)
+
+<img src="docs/vst-compatible.png" alt="VST Compatible" width="110">
 
 ![Screenshot](docs/screenshot.png)
 
@@ -59,9 +61,13 @@ cmake --build build --config Release --target CleanDownsampler_VST3
 
 macOS: install the Xcode command line tools, CMake and Ninja, then run `bash brandkit/mac-build.sh`. It builds the VST3 and Audio
 Unit for Apple silicon and Intel and puts the zip in `dist/mac`. The downloads are built by
-[GitHub's own Macs](.github/workflows/mac.yml), which also install them and run `auval` and `pluginval` on three kinds of Mac.
+[GitHub's own Macs](.github/workflows/mac.yml), which also install them and run `auval` and `pluginval` on Apple silicon and Intel.
 
-## Licence
+## Licence, terms and privacy
 
-[AGPL-3.0](LICENSE), because it is built with the open-source edition of [JUCE](https://juce.com). Provided as is, without
-warranty. VST is a trademark of Steinberg Media Technologies GmbH.
+- **Licence:** [AGPL-3.0](LICENSE), because it is built with the open-source edition of [JUCE](https://juce.com).
+- **Terms:** it is free and provided as is, without warranty. You use it at your own risk. [Read the terms](TERMS.md).
+- **Privacy:** it collects nothing. [Read the privacy policy](PRIVACY.md).
+- **Credits:** [licences of the code by other people](THIRD-PARTY-NOTICES.txt) that is built in.
+
+VST is a registered trademark of Steinberg Media Technologies GmbH.
